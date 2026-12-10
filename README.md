@@ -1,26 +1,18 @@
-# Hi, I'm Ilyas 
+# Hi, I'm Ilyas
 
-Full-stack developer from Agadir, Morocco. Second-year student in software development, focused on **backend work with FastAPI, PostgreSQL and Docker**. I learn by building.
+I'm a software development student and junior backend developer from Agadir, Morocco. I build APIs and document systems, and I enjoy writing CLI tools in Go that automate repetitive developer tasks. I'm open to backend internships and freelance projects.
 
-I'm looking for **internships and freelance backend projects**.
-
-[Portfolio](https://ilyaslog.vercel.app)
+[Portfolio](https://ilyas-bkgo.vercel.app/)
 
 ---
 
-### Featured project
+### Featured projects
 
 **[IDMS](https://github.com/ilyas-bkgo/IDMS)**: a document management system for a small law firm (my PFE project). Users organize PDFs into dossiers, search by meaning or keywords, and ask questions answered with **verified page citations**. Runs fully locally: FastAPI, PostgreSQL + pgvector, Ollama, OCR for scans, role-based access control, French/English/Arabic interface.
 
-### Other projects
+**[DevCheck](https://github.com/ilyas-bkgo/devcheck)** is a Go CLI that checks whether a developer environment is ready to use. It reads a YAML config, flags missing tools or paths, and can preview fixes before running them.
 
-**[devcheck](https://github.com/ilyas-bkgo/devcheck)**: Go CLI that validates a dev environment (tools, paths, env vars, network services) against a YAML config. Timeout-protected checks, TTY-aware output, tested against a pure functional core.
-
-**[expense-splitter-api](https://github.com/ilyas-bkgo/expense-splitter-api)**: FastAPI + PostgreSQL + Docker service that settles group debts with a greedy max-heap simplification algorithm.
-
-**Job Application Tracker**: full-stack Kanban board with a FastAPI / async SQLAlchemy backend and a React 19 + TypeScript frontend (drag-and-drop, analytics dashboard).
-
-**[multithreaded-java-server](https://github.com/ilyas-bkgo/multithreaded-java-server)**: HTTP server built from scratch in Java with raw sockets, using a thread-per-connection model.
+**[Expense Splitter](https://github.com/ilyas-bkgo/expense-splitter-api)** is a FastAPI, PostgreSQL, and Docker service that simplifies group debts into a set of repayments.
 
 ---
 
